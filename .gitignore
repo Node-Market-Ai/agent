@@ -1,0 +1,5 @@
+nodemarket-agent
+results/
+.DS_Store
+*.pid
+*.log
